@@ -1,0 +1,26 @@
+# Arkansas Society of Professional Lobbyists
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Turn these two lines on once the SSL certificate is active in GoDaddy.
+# RewriteCond %{HTTPS} !=on
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Old RapidWeaver page addresses -> new pages (keeps bookmarks and search results working)
+RewriteRule ^styled-7/?(index\.html)?$ /directory.html [L,R=301]
+RewriteRule ^styled/?(index\.html)?$ /guidelines.html [L,R=301]
+RewriteRule ^styled-2/?(index\.html)?$ /links.html [L,R=301]
+RewriteRule ^contact-form/?(index\.html)?$ /join.html [L,R=301]
+RewriteRule ^styled-[3456]/?(index\.html)?$ /join.html#pay [L,R=301,NE]
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/css "access plus 1 week"
+ExpiresByType application/javascript "access plus 1 week"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/jpeg "access plus 1 month"
+</IfModule>

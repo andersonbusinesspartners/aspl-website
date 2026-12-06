@@ -1,0 +1,10 @@
+# Netlify redirects (the .htaccess file does the same job on GoDaddy)
+/styled-7/*      /directory.html   301
+/styled/*        /guidelines.html  301
+/styled-2/*      /links.html       301
+/contact-form/*  /join.html        301
+/styled-3/*      /join.html#pay    301
+/styled-4/*      /join.html#pay    301
+/styled-5/*      /join.html#pay    301
+/styled-6/*      /join.html#pay    301
+/ASPLMemberApplication.pdf  http://www.arklobbyists.org/ASPLMemberApplication.pdf  302
