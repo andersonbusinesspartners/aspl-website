@@ -1,2 +1,9 @@
 [build]
   publish = "."
+
+# PREVIEW ONLY: keeps Google from indexing the Netlify copy while arklobbyists.org
+# is still live on GoDaddy. Delete this block when the domain moves to Netlify.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
