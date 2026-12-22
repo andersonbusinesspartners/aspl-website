@@ -7,6 +7,3 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "SAMEORIGIN"
-    # PREVIEW ONLY: keeps search engines off the Netlify copy while arklobbyists.org
-    # still points at GoDaddy. Delete this line when the domain moves to Netlify.
-    X-Robots-Tag = "noindex, nofollow"
