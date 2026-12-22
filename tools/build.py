@@ -10,6 +10,8 @@ def page(fname,title,desc,body,extra_head="",extra_body=""):
     nav="".join(f'<li><a href="{h}"{" aria-current=\"page\"" if h==fname else ""}>{t}</a></li>' for h,t in NAV)
     fnav="".join(f'<li><a href="{h}">{t}</a></li>' for h,t in NAV)
     full = SITE if fname=="index.html" else f"{title} | {SITE}"
+    canon = "https://arklobbyists.org/" + ("" if fname=="index.html" else fname)
+    canon_tags = "" if fname=="404.html" else f'<meta property="og:url" content="{canon}">\n<link rel="canonical" href="{canon}">\n'
     doc=f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,7 +22,7 @@ def page(fname,title,desc,body,extra_head="",extra_body=""):
 <meta property="og:title" content="{full}">
 <meta property="og:description" content="{desc}">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="img/favicon.png">
+{canon_tags}<link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

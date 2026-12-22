@@ -1,4 +1,4 @@
-# Netlify redirects (the .htaccess file does the same job on GoDaddy)
+# Old RapidWeaver page addresses -> new pages (keeps bookmarks and search results working)
 /styled-7/*      /directory.html   301
 /styled/*        /guidelines.html  301
 /styled-2/*      /links.html       301
@@ -7,4 +7,3 @@
 /styled-4/*      /join.html#pay    301
 /styled-5/*      /join.html#pay    301
 /styled-6/*      /join.html#pay    301
-/ASPLMemberApplication.pdf  http://www.arklobbyists.org/ASPLMemberApplication.pdf  302
